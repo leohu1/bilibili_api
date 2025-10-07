@@ -1,0 +1,7 @@
+aiohttp==3.12.15
+aria2p==0.12.1
+bilibili-api-python==17.3.0
+requests==2.32.5
+rich==14.1.0
+textual==5.3.0
+
